@@ -12,19 +12,19 @@
     "tauri:build": "tauri build"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.10.1",
-    "fast-xml-parser": "^4.5.0",
+    "@tauri-apps/api": "^2.13.0",
+    "fast-xml-parser": "^4.5.7",
     "jszip": "^3.10.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^6.30.1",
+    "react-router-dom": "^7.18.8",
     "rehype-sanitize": "^6.0.0",
     "remark-gfm": "^4.0.1",
     "zustand": "^4.5.5"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.10.1",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/node": "^25.5.0",
     "@types/react": "^18.3.7",
     "@types/react-dom": "^18.3.1",
